@@ -124,6 +124,7 @@ print("whenever you laugh in a friend group, whoever you look at is your favorit
 print('looking at someones forehead while they are talking can make them uncomfortable')
 print('emotional inteligence')
 print("emotional detachment")
+print('hiding or. supressing feelings')
 print('emotional inteligence is understanding your own and other peoples emotions around you')
 print('emotional intelligence can be built up from trauma, espically during childhood.')
 print("Not many people in the world have this type of intelligence.")
