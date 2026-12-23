@@ -132,3 +132,4 @@ print('emotional inteligence is understanding your own and other peoples emotion
 print('emotional intelligence can be built up from trauma, espically during childhood.')
 print("Not many people in the world have this type of intelligence.")
 print('pattern recognition')
+print('highest forms of intelligence')
